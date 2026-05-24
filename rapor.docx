@@ -1,0 +1,91 @@
+Yapay Zekâ ile Kod Geliştirme ve İyileştirme Ödevi
+CineMood – Film/Dizi Öneri ve Watchlist Uygulaması
+Ad Soyad: Ervanur Dumlupınar
+Öğrenci Numarası: 2366653
+Ders: GEP1316 KODLAMA OKURYAZARLIĞI
+Tarih: 24.05.2026
+
+
+1. Seçilen Uygulama Konusu
+Film/dizi öneri listesi uygulaması seçilmiştir. Uygulamanın adı CineMood’dur. Kullanıcılar film ve dizileri listeye ekleyebilir, arayabilir, filtreleyebilir, düzenleyebilir, izlenme durumunu değiştirebilir ve listeden kaldırabilir.
+
+2. Kullanılan Yapay Zekâ Aracı
+Uygulamanın geliştirme sürecinde GitHub Copilot ve ChatGPT gibi yapay zekâ destekli kodlama araçlarından yararlanılmıştır. İlk kod taslağı yapay zekâya verilen prompt ile oluşturulmuş, daha sonra karşılaşılan hatalar ve eksikler yine yapay zekâ yardımıyla düzeltilmiştir.
+
+3. İlk Kod Sürümünün Açıklaması
+İlk kod sürümünde PHP ve TailwindCSS kullanılarak modern dark theme görünümlü bir film/dizi öneri ana sayfası oluşturuldu. Bu sürümde örnek film kartları, arama kutusu, tür filtresi, film ekleme butonu, düzenle ve sil butonları bulunuyordu. Ancak veriler kalıcı değildi ve uygulama gerçek bir veritabanına bağlı değildi.
+
+4. Karşılaşılan Hata veya Eksikler
+İlk sürümde veriler sadece örnek olarak bulunuyordu ve sayfa yenilendiğinde değişiklikler korunmuyordu. İzlenme durumu butonu veritabanı ile senkron çalışmıyordu. Bazı aşamalarda PHP warning ve undefined variable hatalarıyla karşılaşıldı. Ayrıca modal pencere küçük ekranlarda taşma yapıyordu ve kullanıcı hataları için yeterli kontrol bulunmuyordu.
+
+5. Kullanılan Promptlar
+1. PHP, TailwindCSS ve modern dark theme kullanarak bir film/dizi öneri uygulaması için profesyonel bir ana sayfa oluştur.
+
+2. SQLite veritabanı bağlantısı ekle.
+
+3. Film ekleme, listeleme, güncelleme ve silme işlemlerini çalışır hale getir.
+
+4. İzlenme durumu butonunu backend ile senkron çalıştır.
+
+5. Arama ve filtreleme özelliklerini geliştir.
+
+6. Kullanıcı hataları için anlaşılır mesajlar göster.
+
+7. Responsive ve kullanıcı dostu modern bir arayüz geliştir.
+
+
+6. Yapılan İyileştirmeler
+SQLite veritabanı bağlantısı eklendi.
+
+Ekleme, listeleme, güncelleme ve silme işlemleri gerçek çalışır hale getirildi.
+
+Arama ve filtreleme özellikleri geliştirildi.
+
+Boş alan, geçersiz puan ve tekrar kayıt kontrolleri eklendi.
+
+Kullanıcıya başarılı veya hatalı işlemlerden sonra anlaşılır mesajlar gösterildi.
+
+Film ekleme ve düzenleme alanı daha kullanıcı dostu hale getirildi.
+
+İzlenme durumu sistemi geliştirildi.
+
+7. Son Kod Sürümünün Açıklaması
+Son sürümde CineMood uygulaması PHP, SQLite ve TailwindCSS kullanılarak çalışan bir film/dizi öneri listesi uygulamasına dönüştürülmüştür. Kullanıcılar film veya dizi ekleyebilir, kayıtları listeleyebilir, arama ve filtreleme yapabilir, kayıtları düzenleyebilir, listeden kaldırabilir ve izlenme durumunu değiştirebilir.
+
+8. Test Senaryoları ve Çıktılar
+1. Yeni film ekleme testi
+Beklenen sonuç: Film başarıyla listeye eklenir.
+
+2. Yeni dizi ekleme testi
+Beklenen sonuç: Dizi başarıyla listeye eklenir.
+
+3. Aynı filmi tekrar ekleme testi
+Beklenen sonuç: Sistem tekrar kayıt uyarısı verir.
+
+4. Boş alan kontrol testi
+Beklenen sonuç: Sistem hata mesajı gösterir.
+
+5. Geçersiz puan testi
+Beklenen sonuç: Sistem puan sınırı uyarısı verir.
+
+6. Arama testi
+Beklenen sonuç: Aranan içeriğe uygun sonuçlar listelenir.
+
+7. Filtreleme testi
+Beklenen sonuç: Seçilen filtreye uygun içerikler görüntülenir.
+
+8. Güncelleme testi
+Beklenen sonuç: Kayıt başarıyla güncellenir.
+
+9. Silme testi
+Beklenen sonuç: Kayıt listeden kaldırılır.
+
+10. İzlendi / İzlenmedi testi
+Beklenen sonuç: İçeriğin durumu başarıyla değiştirilir.
+
+
+9. İlk ve Son Sürüm Karşılaştırması
+İlk sürümde uygulama daha çok arayüz tasarımı seviyesindeydi. Son sürümde veritabanı bağlantısı, gerçek CRUD işlemleri, hata kontrolü, kullanıcı mesajları ve filtreleme özellikleri eklenmiştir. Böylece uygulama sadece görsel bir tasarımdan çalışan bir veri kayıt sistemine dönüştürülmüştür.
+
+10. Kısa Değerlendirme
+Bu proje sürecinde yapay zekâ destekli kodlama araçları kullanılarak önce temel bir film/dizi öneri arayüzü oluşturuldu. Daha sonra testler sırasında eksikler ve hatalar fark edildi. Yapay zekâdan tekrar yardım alınarak SQLite veritabanı bağlantısı, CRUD işlemleri, hata kontrolü, arama/filtreleme ve kullanıcı mesajları geliştirildi. Sonuç olarak kullanıcıdan veri alabilen, verileri saklayan, listeleyen, güncelleyen ve silebilen çalışan bir uygulama geliştirildi.

@@ -1,0 +1,175 @@
+# 🎬 Film / Dizi Öneri Uygulaması – İş Planı
+
+## 📌 Proje Bilgileri
+
+### Proje Adı
+Film / Dizi Öneri Listesi Uygulaması
+
+### Proje Amacı
+Kullanıcıların film ve dizileri ekleyebildiği, listeleyebildiği, arayabildiği, filtreleyebildiği ve düzenleyebildiği bir web uygulaması geliştirmek.
+
+---
+
+# 🛠 Kullanılacak Teknolojiler
+
+| Teknoloji | Amaç |
+|---|---|
+| PHP | Backend işlemleri |
+| SQLite | Veritabanı |
+| TailwindCSS | Arayüz tasarımı |
+| HTML/CSS | Sayfa yapısı |
+| JavaScript | Dinamik işlemler |
+| VS Code | Kod editörü |
+
+---
+
+# 📅 Geliştirme Süreci
+
+## 1. Proje Kurulumu
+- [ ] Proje klasörünü oluştur
+- [ ] VS Code kurulumu
+- [ ] TailwindCSS kurulumu
+- [ ] SQLite veritabanı oluştur
+
+---
+
+## 2. Veritabanı Tasarımı
+
+### Yapılacaklar
+- [ ] movies tablosu oluştur
+- [ ] Film alanlarını belirle
+
+### Tablo Alanları
+- id
+- title
+- type
+- genre
+- rating
+- watched
+
+---
+
+# 💻 Uygulama Geliştirme Aşamaları
+
+## 3. Film Ekleme Sistemi
+### Yapılacaklar
+- [ ] Form oluştur
+- [ ] Verileri veritabanına kaydet
+- [ ] Boş alan kontrolü yap
+
+---
+
+## 4. Film Listeleme Sistemi
+### Yapılacaklar
+- [ ] Verileri ekrana getir
+- [ ] Kart yapısı oluştur
+- [ ] Düzenli görünüm sağla
+
+---
+
+## 5. Film Silme Sistemi
+### Yapılacaklar
+- [ ] Sil butonu ekle
+- [ ] Veriyi veritabanından kaldır
+
+---
+
+## 6. Film Güncelleme Sistemi
+### Yapılacaklar
+- [ ] Düzenle sayfası oluştur
+- [ ] Güncelleme işlemi yap
+
+---
+
+## 7. Arama Özelliği
+### Yapılacaklar
+- [ ] Film adına göre arama
+- [ ] Sonuçları filtreleme
+
+---
+
+## 8. Filtreleme Sistemi
+### Yapılacaklar
+- [ ] Tür filtreleme
+- [ ] İzlendi / İzlenmedi filtreleme
+
+---
+
+## 9. Hata Kontrolleri
+### Yapılacaklar
+- [ ] Boş veri kontrolü
+- [ ] Geçersiz puan kontrolü
+- [ ] Hata mesajları gösterme
+
+---
+
+## 10. Tasarım Geliştirme
+### Yapılacaklar
+- [ ] TailwindCSS ile modern tasarım
+- [ ] Responsive yapı
+- [ ] Kullanıcı dostu arayüz
+
+---
+
+# 🤖 Yapay Zekâ Kullanımı
+
+## Kullanılacak Araçlar
+- ChatGPT
+- GitHub Copilot
+
+## Yapay Zekâdan Alınacak Yardımlar
+- İlk kod taslağı
+- Hata düzeltme
+- Arama sistemi
+- Filtreleme sistemi
+- Tasarım geliştirme
+
+---
+
+# 🧪 Test Planı
+
+| Test No | Test Açıklaması | Beklenen Sonuç |
+|---|---|---|
+| 1 | Film ekleme | Başarılı kayıt |
+| 2 | Boş veri girme | Hata mesajı |
+| 3 | Film silme | Kayıt silinmeli |
+| 4 | Güncelleme | Veri güncellenmeli |
+| 5 | Arama | Doğru sonuç |
+| 6 | Tür filtreleme | Filtre çalışmalı |
+| 7 | Geçersiz puan | Uyarı göstermeli |
+| 8 | Aynı kayıt ekleme | Uyarı vermeli |
+
+---
+
+# 📈 Yapılacak İyileştirmeler
+
+## İlk Sürüm
+- Temel CRUD işlemleri
+
+## Sonraki İyileştirmeler
+- [ ] Arama sistemi
+- [ ] Filtreleme
+- [ ] Hata kontrolleri
+- [ ] Daha modern tasarım
+- [ ] Kullanıcı mesajları
+
+---
+
+# 📂 Teslim Edilecekler
+
+- [ ] İlk kod sürümü
+- [ ] Son kod sürümü
+- [ ] Rapor dosyası
+- [ ] Test senaryoları
+- [ ] Ekran görüntüleri
+- [ ] Kullanılan promptlar
+
+---
+
+# 🎯 Hedef
+
+Projeyi çalışır halde tamamlamak ve:
+- CRUD işlemlerini eksiksiz yapmak
+- Yapay zekâ destekli geliştirme sürecini göstermek
+- En az 2 iyileştirme yapmak
+- Test senaryolarını başarılı şekilde sunmak

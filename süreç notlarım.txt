@@ -1,0 +1,31 @@
+PHP, TailwindCSS ve modern dark theme kullanarak bir film/dizi öneri uygulaması için profesyonel bir ana sayfa oluştur.
+
+Özellikler:
+- Modern Netflix benzeri tasarım
+- Responsive yapı
+- Dark mode görünüm
+- Üstte büyük başlık alanı
+- Film ekleme butonu
+- Arama kutusu
+- Tür filtreleme dropdown alanı
+- Film kartları sistemi
+- Her kartta:
+  - Film adı
+  - Tür
+  - Puan
+  - İzlenme durumu
+  - Düzenle butonu
+  - Sil butonu
+
+Tasarım:
+- TailwindCSS kullan
+- Kırmızı vurgu renkleri kullan
+- Hover animasyonları ekle
+- Kartlara gölge efekti ekle
+- Kullanıcı dostu görünüm oluştur
+
+Kod:
+- index.php içinde çalışsın
+- Tailwind CDN kullan
+- Şimdilik örnek film verileri kullan
+- Kod düzenli ve okunabilir olsun

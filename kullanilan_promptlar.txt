@@ -1,0 +1,39 @@
+1. PHP, TailwindCSS ve modern dark theme kullanarak bir film/dizi öneri uygulaması için profesyonel bir ana sayfa oluştur.
+
+2. Modern Netflix benzeri responsive dark mode arayüz tasarla.
+
+3. Film kartları sistemi oluştur. Kartlarda film adı, tür, puan, izlenme durumu, düzenle ve sil butonları bulunsun.
+
+4. Film ekleme modalı oluştur.
+
+5. Arama kutusu ve tür filtreleme sistemi ekle.
+
+6. SQLite veritabanı bağlantısı ekle.
+
+7. Film ekleme, listeleme, güncelleme ve silme işlemlerini gerçek çalışır hale getir.
+
+8. Kullanıcıdan gelen verileri SQLite veritabanına kaydet.
+
+9. Prepared statement kullanarak güvenli CRUD işlemleri oluştur.
+
+10. İzlendi / İzlenmedi butonunu SQLite backend ile senkron çalıştır.
+
+11. Sayfa yenilense bile verilerin korunmasını sağla.
+
+12. Aynı filmin tekrar eklenmesini engelle.
+
+13. Boş alan ve geçersiz puan girişleri için hata kontrolü ekle.
+
+14. Kullanıcıya başarılı ve hatalı işlemler sonrası toast mesajları göster.
+
+15. Film ekleme modalını küçük ekranlarda taşmayacak şekilde düzenle.
+
+16. Arama özelliğini geliştir ve tür/yorum alanlarında da arama yap.
+
+17. Modern ve kullanıcı dostu CineMood arayüzü oluştur.
+
+18. Responsive tasarım geliştir.
+
+19. Hover animasyonları ve modern kart efektleri ekle.
+
+20. Kodları daha düzenli hale getir ve fonksiyonlara ayır.

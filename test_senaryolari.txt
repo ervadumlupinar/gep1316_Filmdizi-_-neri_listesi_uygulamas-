@@ -1,0 +1,118 @@
+TEST SENARYOLARI
+
+1. Yeni film ekleme testi
+Açıklama:
+Kullanıcı yeni bir film eklemeyi dener.
+
+Adımlar:
+- “Listeye Ekle” butonuna basılır.
+- Film adı, tür, puan, poster ve yorum bilgileri girilir.
+- Kaydet butonuna basılır.
+
+Beklenen Sonuç:
+Film başarıyla listeye eklenir ve ekranda görüntülenir.
+
+
+2. Yeni dizi ekleme testi
+Açıklama:
+Kullanıcı yeni bir dizi eklemeyi dener.
+
+Adımlar:
+- “Listeye Ekle” butonuna basılır.
+- Dizi bilgileri girilir.
+- Kaydet butonuna basılır.
+
+Beklenen Sonuç:
+Dizi listeye başarıyla eklenir.
+
+
+3. Aynı filmi tekrar ekleme testi
+Açıklama:
+Kullanıcı daha önce eklenmiş bir filmi tekrar eklemeyi dener.
+
+Adımlar:
+- Daha önce eklenmiş bir film tekrar eklenmeye çalışılır.
+
+Beklenen Sonuç:
+Sistem tekrar kayıt uyarısı verir ve aynı kayıt ikinci kez eklenmez.
+
+
+4. Boş alan kontrol testi
+Açıklama:
+Kullanıcı gerekli alanları boş bırakır.
+
+Adımlar:
+- Film adı veya tür alanı boş bırakılır.
+- Kaydet butonuna basılır.
+
+Beklenen Sonuç:
+Sistem hata mesajı gösterir ve kayıt oluşturulmaz.
+
+
+5. Geçersiz puan testi
+Açıklama:
+Kullanıcı geçersiz puan girer.
+
+Adımlar:
+- Puan alanına 11 gibi geçersiz bir değer girilir.
+
+Beklenen Sonuç:
+Sistem puanın 0-10 arasında olması gerektiğini bildirir.
+
+
+6. Arama testi
+Açıklama:
+Kullanıcı belirli bir filmi arar.
+
+Adımlar:
+- Arama kutusuna film adı yazılır.
+
+Beklenen Sonuç:
+Sadece aranan içeriğe uygun sonuçlar görüntülenir.
+
+
+7. Filtreleme testi
+Açıklama:
+Kullanıcı içerikleri filtrelemeyi dener.
+
+Adımlar:
+- Tür filtresinden bir kategori seçilir.
+
+Beklenen Sonuç:
+Sadece seçilen kategoriye ait içerikler görüntülenir.
+
+
+8. Güncelleme testi
+Açıklama:
+Kullanıcı mevcut bir kaydı düzenler.
+
+Adımlar:
+- Düzenle butonuna basılır.
+- Film bilgileri değiştirilir.
+- Güncelle butonuna basılır.
+
+Beklenen Sonuç:
+Kayıt başarıyla güncellenir.
+
+
+9. Silme testi
+Açıklama:
+Kullanıcı bir kaydı listeden kaldırır.
+
+Adımlar:
+- Sil butonuna basılır.
+- Onay verilir.
+
+Beklenen Sonuç:
+Kayıt listeden kaldırılır.
+
+
+10. İzlendi / İzlenmedi testi
+Açıklama:
+Kullanıcı içeriklerin izlenme durumunu değiştirir.
+
+Adımlar:
+- İzlendi/İzlenmedi butonuna basılır.
+
+Beklenen Sonuç:
+İçeriğin izlenme durumu başarıyla güncellenir.
